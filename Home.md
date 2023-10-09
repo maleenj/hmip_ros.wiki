@@ -6,13 +6,13 @@ This page documents the [hmip_framework](https://github.com/maleenj/hmip_ros/wik
 
 The predictive framework contains 3 nodes.
 
-1. Vector Field Node ([predict_hand_vf](https://github.com/maleenj/hmip_ros/wiki#vector-field-node): Can independently predict hand endpoints based on proposed vector field representation.
+1. Vector Field Node ([predict_hand_vf](https://github.com/maleenj/hmip_ros/wiki#vector-field-node)): Can independently predict hand endpoints based on proposed vector field representation.
 2. Gaze Node ([predict_gaze](https://github.com/maleenj/hmip_ros/wiki#gaze-predict-node)): Independently predict hand endpoints based on gaze fixation.
 3. Naive Bayes Classifier ([predict_nbc](https://github.com/maleenj/hmip_ros/wiki#nbc-node)): Combines the above two modalities to provide a fused prediction result.
 
 ## Vector Field Node
 
-This node subscribes to '/hand_tracker/hand_traj' which should contain hand-tracking data (positions and velocities in 3DOF) as a JointTrajectoryPoint. This hand-tracking data can be from any state-of-the-art hand-tracking system (reformatted and remapped to the /hand_tracker/hand_traj topic) or the visual hand-tracking system provided in our package hand_gaze_trackers
+This node subscribes to '/hand_tracker/hand_traj' which should contain hand-tracking data (positions and velocities in 3DOF) as a JointTrajectoryPoint. This hand-tracking data can be from any state-of-the-art hand-tracking system (reformatted and remapped to the /hand_tracker/hand_traj topic) or the visual hand-tracking system provided in our package [hand_gaze_trackers](https://github.com/maleenj/hmip_ros/wiki#hand_gaze_trackers)
 
 ### Dependencies
 
@@ -40,7 +40,7 @@ msg type: prediction_msgs.Prediction
 
 ## Gaze Predict node
 
-This node subscribes to '/gaze_tracker/gaze_traj' which should contain gaze-fixation data (gaze counts) as a JointTrajectoryPoint. This gaze-tracking data can be from any state-of-the-art gaze-tracking system (reformatted and remapped to the /gaze_tracker/gaze_traj topic) or the visual gaze-tracking system provided in our package hand_gaze_trackers
+This node subscribes to '/gaze_tracker/gaze_traj' which should contain gaze-fixation data (gaze counts) as a JointTrajectoryPoint. This gaze-tracking data can be from any state-of-the-art gaze-tracking system (reformatted and remapped to the /gaze_tracker/gaze_traj topic) or the visual gaze-tracking system provided in our package [hand_gaze_trackers](https://github.com/maleenj/hmip_ros/wiki#hand_gaze_trackers)
 
 ### Dependencies
 ROS Noetic
