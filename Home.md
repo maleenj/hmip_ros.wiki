@@ -2,39 +2,76 @@ Welcome to the hmip_ros wiki!
 
 # hmip_framework
 
-3 nodes. State of the art trackers. we use mediapipe
+The predictive framework contains 3 nodes.
+
+1. Vector Field Node (predict_hand_vf): Can independently predict hand endpoints based on proposed vector field representation.
+2. Gaze Node (predict_gaze): Independently predict hand endpoints based on gaze fixation.
+3. Naive Bayes Classifier (predict_nbc): Combines the above two modalities to provide a fused prediction result.
 
 ## Vector Field Node
 
-hand data needs to come in as
+This node subscribes to '/hand_tracker/hand_traj' which should contain hand-tracking data (positions and velocities in 3DOF) as a JointTrajectoryPoint. This hand-tracking data can be from any state-of-the-art hand-tracking system (reformatted and remapped to the /hand_tracker/hand_traj topic) or the visual hand-tracking system provided in our package hand_gaze_trackers
 
 ### Dependencies
 
+ROS Noetic
+
 ### Configuration
+
+To configure the endpoint locations of this package edit the "h" field in the file hmip_framework/config/object_locations.yaml
+
+Object locations require x, y, z locations relative to the tracking sensor.
+
+Example:
+
+h: [0.33398817630410427, -0.011374734314259742, 0.581207004031759]
 
 ### Topics
 
-Subscribed to
+Subscribes to:
+/hand_tracker/hand_traj
+msg type: trajectory_msg.JointTrajectoryPoint
 
-Publishes
+Publishes:
+/predict_hand_vf/prediction
+msg type: prediction_msgs.Prediction
 
 ## Gaze Predict node
 
-gaze data needs to come in as
+This node subscribes to '/gaze_tracker/gaze_traj' which should contain gaze-fixation data (gaze counts) as a JointTrajectoryPoint. This gaze-tracking data can be from any state-of-the-art gaze-tracking system (reformatted and remapped to the /gaze_tracker/gaze_traj topic) or the visual gaze-tracking system provided in our package hand_gaze_trackers
 
 ### Dependencies
+ROS Noetic
 
 ### Configuration
+To configure the endpoint locations of this package edit the "g" field in the file hmip_framework/config/object_locations.yaml
+
+Object locations require x, y, z locations relative to the tracking sensor.
+
+Example:
+
+Example:
+
+h: [0.33398817630410427, -0.011374734314259742, 0.581207004031759]
 
 ### Topics
 
-Subscribed to
+Subscribes to:
+/gaze_tracker/gaze_traj
+msg type: trajectory_msg.JointTrajectoryPoint
+
+Publishes:
+/predict_gaze/prediction
+msg type: prediction_msgs.Prediction
 
 ## NBC node
 
-NBC node combines data
+The NBC node subscribes to '/predict_hand_vf/prediction' and '/predict_gaze/prediction' and provides a combined prediction,
 
 ### Dependencies
+
+ROS Noetic
+scipy
 
 ### Configuration
 
