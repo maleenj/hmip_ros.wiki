@@ -1,6 +1,6 @@
 Welcome to the hmip_ros wiki!
 
-This page documents the hmip_framework package and the [hand_gaze_trackers](https://github.com/maleenj/hmip_ros/wiki#hand_gaze_trackers) package.
+This page documents the [hmip_framework](https://github.com/maleenj/hmip_ros/wiki#hmip_framework) package and the [hand_gaze_trackers](https://github.com/maleenj/hmip_ros/wiki#hand_gaze_trackers) package.
 
 # hmip_framework
 
