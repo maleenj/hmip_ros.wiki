@@ -32,7 +32,7 @@ h: [0.33398817630410427, -0.011374734314259742, 0.581207004031759]
 
 Subscribes to:
 * /hand_tracker/hand_traj
-** msg type: trajectory_msg.JointTrajectoryPoint
+msg type: trajectory_msg.JointTrajectoryPoint
 
 Publishes:
 * /predict_hand_vf/prediction
