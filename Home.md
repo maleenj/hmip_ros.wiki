@@ -52,8 +52,6 @@ Object locations require x, y, z locations relative to the tracking sensor.
 
 Example:
 
-Example:
-
 h: [0.33398817630410427, -0.011374734314259742, 0.581207004031759]
 
 ### Topics
@@ -77,6 +75,8 @@ The NBC node subscribes to '/predict_hand_vf/prediction' and '/predict_gaze/pred
 
 ### Configuration
 
+Object locations need to completed at hmip_framework/config/object_locations.yaml
+
 ### Topics
 
 Subscribes to:
@@ -97,7 +97,6 @@ msg type: prediction_msgs.Prediction
 
 * /predict_nbc/gaze_prediction <be>  
 msg type: prediction_msgs.Prediction
-
 
 
 # hand_gaze_predict
