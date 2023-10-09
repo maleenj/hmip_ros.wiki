@@ -20,7 +20,7 @@ ROS Noetic
 
 ### Configuration
 
-To configure the endpoint locations of this package edit the "h" field in the file hmip_framework/config/object_locations.yaml
+To configure the endpoint locations of this package edit the "h" field in the file 'hmip_framework/config/object_locations.yaml'
 
 Object locations require x, y, z locations relative to the tracking sensor.
 
@@ -46,7 +46,7 @@ This node subscribes to '/gaze_tracker/gaze_traj' which should contain gaze-fixa
 ROS Noetic
 
 ### Configuration
-To configure the endpoint locations of this package edit the "g" field in the file hmip_framework/config/object_locations.yaml
+To configure the endpoint locations of this package edit the "g" field in the file 'hmip_framework/config/object_locations.yaml'
 
 Object locations require x, y, z locations relative to the tracking sensor.
 
@@ -75,7 +75,7 @@ The NBC node subscribes to '/predict_hand_vf/prediction' and '/predict_gaze/pred
 
 ### Configuration
 
-Object locations need to completed at hmip_framework/config/object_locations.yaml
+Object locations need to completed at 'hmip_framework/config/object_locations.yaml'
 
 ### Topics
 
