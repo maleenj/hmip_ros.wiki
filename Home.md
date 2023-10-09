@@ -1,5 +1,7 @@
 Welcome to the hmip_ros wiki!
 
+This page documents the hmip_framework package and the hand_gaze_trackers package.
+
 # hmip_framework
 
 The predictive framework contains 3 nodes.
