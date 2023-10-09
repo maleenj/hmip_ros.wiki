@@ -1,6 +1,6 @@
 Welcome to the hmip_ros wiki!
 
-This page documents the hmip_framework package and the hand_gaze_trackers package.
+This page documents the hmip_framework package and the [hand_gaze_trackers](https://github.com/maleenj/hmip_ros/wiki#hand_gaze_trackers) package.
 
 # hmip_framework
 
@@ -99,7 +99,7 @@ msg type: prediction_msgs.Prediction
 msg type: prediction_msgs.Prediction
 
 
-# hand_gaze_predict
+# hand_gaze_trackers
 
 The hand and gaze tracker nodes provide a visual tracking system for hand and gaze data based on Google Mediapipe libraries.
 
