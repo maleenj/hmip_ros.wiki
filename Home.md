@@ -101,20 +101,63 @@ msg type: prediction_msgs.Prediction
 
 # hand_gaze_predict
 
-## hand node
+The hand and gaze tracker nodes provide a visual tracking system for hand and gaze data based on Google Mediapipe libraries.
+
+## handtrack node
 
 ### Dependencies
 
+* ROS Noetic
+* Opencv (opencv-python: CV2)
+* cv_bridge
+* mediapipe
+
 ### Configuration
+
+Calibration: Camera calibration should be carried out. Calibrated values should be included at '/hmip_framework/config/calibration'
 
 ### Topics
 
-## Gaze node
+Subscribes to:
+* /usb_cam/image_raw <be>  
+msg type: sensor_msgs.Image
+
+* /usb_cam/camera_info <be>  
+msg type: sensor_msgs.CameraInfo
+
+Publishes:
+*/hand_tracker/image <be>  
+msg type: trajectory_msg.JointTrajectoryPoint
+
+* /usb_cam/image_raw <be>  
+msg type: sensor_msgs.Image
+
+## gazetrack node
 
 ### Dependencies
 
+* ROS Noetic
+* Opencv (opencv-python: CV2)
+* cv_bridge
+* mediapipe
+
 ### Configuration
+
+Calibration: Camera calibration should be carried out. Calibrated values should be included at '/hmip_framework/config/calibration'
 
 ### Topics
 
+Subscribes to:
+* /usb_cam/image_raw <be>  
+msg type: sensor_msgs.Image
+
+* /usb_cam/camera_info <be>  
+msg type: sensor_msgs.CameraInfo
+
+Publishes:
+* /gaze_tracker/gaze_traj <be>  
+msg type: trajectory_msg.JointTrajectoryPoint
+
+* /gaze_tracker/image <be>  
+msg type: sensor_msgs.Image
 
