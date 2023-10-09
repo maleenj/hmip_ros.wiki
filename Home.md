@@ -6,9 +6,9 @@ This page documents the [hmip_framework](https://github.com/maleenj/hmip_ros/wik
 
 The predictive framework contains 3 nodes.
 
-1. Vector Field Node (predict_hand_vf): Can independently predict hand endpoints based on proposed vector field representation.
-2. Gaze Node (predict_gaze): Independently predict hand endpoints based on gaze fixation.
-3. Naive Bayes Classifier (predict_nbc): Combines the above two modalities to provide a fused prediction result.
+1. Vector Field Node ([predict_hand_vf](https://github.com/maleenj/hmip_ros/wiki#vector-field-node): Can independently predict hand endpoints based on proposed vector field representation.
+2. Gaze Node ([predict_gaze](https://github.com/maleenj/hmip_ros/wiki#gaze-predict-node)): Independently predict hand endpoints based on gaze fixation.
+3. Naive Bayes Classifier ([predict_nbc](https://github.com/maleenj/hmip_ros/wiki#nbc-node)): Combines the above two modalities to provide a fused prediction result.
 
 ## Vector Field Node
 
