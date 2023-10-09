@@ -31,7 +31,7 @@ h: [0.33398817630410427, -0.011374734314259742, 0.581207004031759]
 ### Topics
 
 Subscribes to:
-* /hand_tracker/hand_traj
+* /hand_tracker/hand_traj ( <be> )  
 msg type: trajectory_msg.JointTrajectoryPoint
 
 Publishes:
