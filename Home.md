@@ -31,12 +31,12 @@ h: [0.33398817630410427, -0.011374734314259742, 0.581207004031759]
 ### Topics
 
 Subscribes to:
-/hand_tracker/hand_traj
-msg type: trajectory_msg.JointTrajectoryPoint
+* /hand_tracker/hand_traj
+* msg type: trajectory_msg.JointTrajectoryPoint
 
 Publishes:
-/predict_hand_vf/prediction
-msg type: prediction_msgs.Prediction
+* /predict_hand_vf/prediction
+* msg type: prediction_msgs.Prediction
 
 ## Gaze Predict node
 
@@ -59,12 +59,12 @@ h: [0.33398817630410427, -0.011374734314259742, 0.581207004031759]
 ### Topics
 
 Subscribes to:
-/gaze_tracker/gaze_traj
-msg type: trajectory_msg.JointTrajectoryPoint
+* /gaze_tracker/gaze_traj
+* msg type: trajectory_msg.JointTrajectoryPoint
 
 Publishes:
-/predict_gaze/prediction
-msg type: prediction_msgs.Prediction
+* /predict_gaze/prediction
+* msg type: prediction_msgs.Prediction
 
 ## NBC node
 
@@ -72,16 +72,32 @@ The NBC node subscribes to '/predict_hand_vf/prediction' and '/predict_gaze/pred
 
 ### Dependencies
 
-ROS Noetic
-scipy
+* ROS Noetic
+* scipy
 
 ### Configuration
 
 ### Topics
 
-Subscribed to
+Subscribes to:
 
-Publishes
+* /predict_hand_vf/prediction
+* msg type: prediction_msgs.Prediction
+
+* /predict_gaze/prediction
+* msg type: prediction_msgs.Prediction
+
+Publishes:
+
+* /predict_nbc/comb_prediction
+* msg type: prediction_msgs.Prediction
+
+* /predict_nbc/hand_prediction
+* msg type: prediction_msgs.Prediction
+
+* /predict_nbc/gaze_prediction
+* msg type: prediction_msgs.Prediction
+
 
 
 # hand_gaze_predict
